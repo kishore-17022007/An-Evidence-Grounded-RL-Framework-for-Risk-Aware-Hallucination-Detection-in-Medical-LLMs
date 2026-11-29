@@ -61,18 +61,7 @@ The separate verification service uses the **Europe PMC REST API** to retrieve p
 
 It can report insufficient evidence when available excerpts do not satisfy its baseline rules. However, lexical similarity is not semantic entailment, and retrieved abstracts do not establish medical truth. The live verification service is not yet integrated with the trained RL policies.
 
-## Technology Stack
 
-| Category | Technologies |
-|---|---|
-| Programming language | Python |
-| Deep learning | PyTorch |
-| RL environment | Gymnasium |
-| Dataset | MedHallu |
-| Literature retrieval | Europe PMC REST API |
-| Dashboard | Streamlit |
-| Testing | pytest |
-| Visualization | Matplotlib-based research figures |
 
 ## Limitations
 
